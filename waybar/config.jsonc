@@ -1,28 +1,10 @@
 {
     "layer": "top", // Waybar at top layer
     "position": "top", // Waybar at the bottom of your screen
-    "height": 32, // Waybar height
-    // "width": 1366, // Waybar width
-    // Choose the order of the modules
+    "height": 24, // Waybar height
     "modules-left": ["hyprland/workspaces", "hyprland/mode", "custom/spotify"],
     "modules-center": ["hyprland/window"],
     "modules-right": ["pulseaudio", "network", "cpu","memory", "battery", "tray", "clock"],
-    // "hyprland/workspaces": {
-    //     "disable-scroll": true,
-    //     "all-outputs": false,
-    //     "format": "{icon}{windows}",
-    //     "format-icons": {
-    //         "1:web": "",
-    //         "2:code": "",
-    //         "3:term": "",
-    //         "4:work": "",
-    //         "5:music": "",
-    //         "6:docs": "",
-    //         "urgent": "",
-    //         "focused": "",
-    //         "default": ""
-    //     }
-    // },
     "hyprland/workspaces": {
 	"format": "{name}: {icon}",
 	"format-icons": {
@@ -30,7 +12,7 @@
 		"default": ""
 	},
        "persistent-workspaces": {
-             "*": 5 // 5 workspaces by default on every monitor
+             "*": 5
        }
 },
 
@@ -82,14 +64,14 @@
         "format-muted": "",
         "format-icons": {
             "headphones": "",
-            "handsfree": "",
-            "headset": "",
+            "handsfree": "",
+            "headset": "󰋎",
             "phone": "",
             "portable": "",
             "car": "",
             "default": ["", ""]
         },
-        "on-click": "helvum"
+        "on-click": ""
     },
     "custom/spotify": {
         "format": " {}",

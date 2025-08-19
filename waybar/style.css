@@ -10,17 +10,15 @@
 }
 
 window {
-    color:      rgba(217, 216, 216, 1);
-    background: rgba(1, 1, 1, 0.40);
+    color:#4d4d4d;
+    background: rgba(1, 1, 1, 0.00);
 }
 
 window#waybar.solo {
-    background: rgba(1, 1, 1, 0.40);
 }
 
 #workspaces {
     border-radius: 20px;
-    background: rgba(40, 42, 54, 0.85);
     transition: none;
 }
 
@@ -56,6 +54,13 @@ window#waybar.solo {
     min-width:  25px;
 }
 
+
+#network{
+    color: #4d4d4d;
+}
+
+    
+
 #clock {
     margin-left: 4px;
     margin-right: 4px;
@@ -64,7 +69,7 @@ window#waybar.solo {
     border-radius: 20px;
     transition: none;
     color: #4d4d4d;
-    background: rgba(107, 142, 35, 0.85);
+    /* background: rgba(107, 142, 35, 0.85); */
 }
 
 #custom-notif {
@@ -75,7 +80,7 @@ window#waybar.solo {
     border-radius: 20px;
     transition: none;
     color: #4d4d4d;
-    background: rgb(238,130,238);
+    /* background: rgb(238,130,238); */
 }
 
 #custom-cmus {
@@ -108,13 +113,13 @@ window#waybar.solo {
     padding-right: 10px;
     border-radius: 20px;
     transition: none;
-    background: rgba(40, 42, 54, 0.85);
+    /* background: rgba(40, 42, 54, 0.85); */
     color: #4d4d4d;
     background: rgba(222, 184, 135, 0.85);
 }
 
 #custom-lhtping.red {
-    background: rgba(205, 92, 92, 0.85);
+    /* background: rgba(205, 92, 92, 0.85); */
 }
 
 #custom-tidepool {
@@ -132,15 +137,15 @@ window#waybar.solo {
 }
 
 #custom-tidepool.orange {
-    background: rgba(243, 156, 18, 0.85);
+    /* background: rgba(243, 156, 18, 0.85); */
 }
 
 #custom-tidepool.yellow {
-    background: rgba(252, 214, 112, 0.85);
+    /* background: rgba(252, 214, 112, 0.85); */
 }
 
 #custom-tidepool.green {
-    background: rgba(154, 205, 50, 0.85);
+    /* background: rgba(154, 205, 50, 0.85); */
 }
 
 #custom-time {
@@ -151,7 +156,7 @@ window#waybar.solo {
     border-radius: 20px;
     transition: none;
     color: #4d4d4d;
-    background: rgba(154, 205, 50, 0.85);
+    /* background: rgba(154, 205, 50, 0.85); */
 }
 
 #custom-weather {
@@ -162,7 +167,7 @@ window#waybar.solo {
     border-radius: 20px;
     transition: none;
     color: #4d4d4d;
-    background: rgba(218, 112, 214, 0.85);
+    /* background: rgba(218, 112, 214, 0.85); */
 }
 
 #custom-unsync {
@@ -217,7 +222,7 @@ window#waybar.solo {
     border-radius: 20px;
     transition: none;
     color: #4d4d4d;
-    background: rgba(189, 183, 107, 0.85);
+    /* background: rgba(189, 183, 107, 0.85); */
 }
 
 #cpu {
@@ -228,7 +233,7 @@ window#waybar.solo {
     border-radius: 20px;
     transition: none;
     color: #4d4d4d;
-    background: rgba(205, 92, 92, 0.85);
+    /* background: rgba(205, 92, 92, 0.85); */
 }
 
 #battery {
@@ -239,7 +244,7 @@ window#waybar.solo {
     border-radius: 20px;
     transition: none;
     color: #4d4d4d;
-    background: rgba(176, 196, 222, 0.85);
+    /* background: rgba(176, 196, 222, 0.85); */
 }
 
 #memory {
@@ -250,7 +255,7 @@ window#waybar.solo {
     border-radius: 20px;
     transition: none;
     color: #4d4d4d;
-    background: rgba(222, 184, 135, 0.85);
+    /* background: rgba(222, 184, 135, 0.85); */
 }
 
 #tray {
